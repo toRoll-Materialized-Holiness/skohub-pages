@@ -1,6 +1,6 @@
 [project]
-name = "toRoll_TOM_Vocabulary"
-version = "v1.0.0"
+name = "toRoll TOM Vocabulary"
+version = "v1.1.0-SNAPSHOT"
 description = "This vocabulary describes and establishes distinctive terms for decorated Hebrew letters in medieval Torah scrolls (tagin and otiyyot meshunnot)."
 
 keywords = ["thesaurus", "Torah", "tagin", "otiyyot meshunnot", "annotation", "SKOS"]

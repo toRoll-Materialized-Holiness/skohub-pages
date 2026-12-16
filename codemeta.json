@@ -43,9 +43,9 @@
       "affiliation": "Karlsruhe Institute of Technology (KIT)"
     }
   ],
-  "name": "toRoll_TOM_Vocabulary",
+  "name": "toRoll TOM Vocabulary",
   "description": "This vocabulary describes and establishes distinctive terms for decorated Hebrew letters in medieval Torah scrolls (tagin and otiyyot meshunnot).",
-  "version": "v1.0.0",
+  "version": "v1.1.0-SNAPSHOT",
   "keywords": [
     "thesaurus",
     "Torah",
