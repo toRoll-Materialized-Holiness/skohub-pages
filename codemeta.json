@@ -1,0 +1,149 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Laura",
+      "familyName": "Frank",
+      "@id": "https://orcid.org/0000-0001-6286-2771",
+      "identifier": "https://orcid.org/0000-0001-6286-2771",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Germaine",
+      "familyName": "Götzelmann",
+      "@id": "https://orcid.org/0000-0003-3974-3728",
+      "identifier": "https://orcid.org/0000-0003-3974-3728",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Christopher",
+      "familyName": "Raquet",
+      "@id": "https://orcid.org/0009-0003-2196-9187",
+      "identifier": "https://orcid.org/0009-0003-2196-9187",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Philipp",
+      "familyName": "Tögel",
+      "@id": "https://orcid.org/0000-0002-1791-0268",
+      "identifier": "https://orcid.org/0000-0002-1791-0268",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Danah",
+      "familyName": "Tonne",
+      "@id": "https://orcid.org/0000-0001-6296-7282",
+      "identifier": "https://orcid.org/0000-0001-6296-7282",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    }
+  ],
+  "name": "toRoll_TOM_Vocabulary",
+  "description": "This vocabulary describes and establishes distinctive terms for decorated Hebrew letters in medieval Torah scrolls (tagin and otiyyot meshunnot).",
+  "version": "v1.0.0",
+  "keywords": [
+    "thesaurus",
+    "Torah",
+    "tagin",
+    "otiyyot meshunnot",
+    "annotation",
+    "SKOS"
+  ],
+  "maintainer": [
+    {
+      "@type": "Person",
+      "givenName": "Laura",
+      "familyName": "Frank",
+      "@id": "https://orcid.org/0000-0001-6286-2771",
+      "identifier": "https://orcid.org/0000-0001-6286-2771",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Germaine",
+      "familyName": "Götzelmann",
+      "@id": "https://orcid.org/0000-0003-3974-3728",
+      "identifier": "https://orcid.org/0000-0003-3974-3728",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Christopher",
+      "familyName": "Raquet",
+      "@id": "https://orcid.org/0009-0003-2196-9187",
+      "identifier": "https://orcid.org/0009-0003-2196-9187",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Philipp",
+      "familyName": "Tögel",
+      "@id": "https://orcid.org/0000-0002-1791-0268",
+      "identifier": "https://orcid.org/0000-0002-1791-0268",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Danah",
+      "familyName": "Tonne",
+      "@id": "https://orcid.org/0000-0001-6296-7282",
+      "identifier": "https://orcid.org/0000-0001-6296-7282",
+      "affiliation": "Karlsruhe Institute of Technology (KIT)"
+    }
+  ],
+  "license": [
+    "https://spdx.org/licenses/Apache-2.0"
+  ],
+  "codeRepository": "https://github.com/toRoll-Materialized-Holiness/skohub-pages/",
+  "contributor": [
+    {
+      "@type": "Person",
+      "givenName": "Aram",
+      "familyName": "Abu-Saleh",
+      "affiliation": "Freie Universität Berlin (FU)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Anne May",
+      "familyName": "Dallendörfer",
+      "affiliation": "Freie Universität Berlin (FU)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Dana",
+      "familyName": "Eichhorst",
+      "affiliation": "Freie Universität Berlin (FU)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Emese",
+      "familyName": "Kozma"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Annett",
+      "familyName": "Martini",
+      "affiliation": "Freie Universität Berlin (FU)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Katharina Haddasah",
+      "familyName": "Wendl",
+      "affiliation": "Freie Universität Berlin (FU)"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Juan",
+      "familyName": "Mora Zepeda",
+      "affiliation": "Universität Heidelberg"
+    }
+  ],
+  "issueTracker": "https://github.com/toRoll-Materialized-Holiness/skohub-pages/issues",
+  "dateCreated": "2020-11-03",
+  "dateModified": "2026-12-16"
+}

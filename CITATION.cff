@@ -1,0 +1,78 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using these metadata.
+type: software
+title: toRoll_TOM_Vocabulary
+abstract: This vocabulary describes and establishes distinctive terms for decorated Hebrew letters in medieval Torah 
+  scrolls (tagin and otiyyot meshunnot).
+version: v1.0.0
+keywords:
+  - thesaurus
+  - Torah
+  - tagin
+  - otiyyot meshunnot
+  - annotation
+  - SKOS
+authors:
+  - orcid: https://orcid.org/0000-0001-6286-2771
+    family-names: Frank
+    given-names: Laura
+    affiliation: Karlsruhe Institute of Technology (KIT)
+  - orcid: https://orcid.org/0000-0003-3974-3728
+    family-names: Götzelmann
+    given-names: Germaine
+    affiliation: Karlsruhe Institute of Technology (KIT)
+  - orcid: https://orcid.org/0009-0003-2196-9187
+    family-names: Raquet
+    given-names: Christopher
+    affiliation: Karlsruhe Institute of Technology (KIT)
+  - orcid: https://orcid.org/0000-0002-1791-0268
+    family-names: Tögel
+    given-names: Philipp
+    affiliation: Karlsruhe Institute of Technology (KIT)
+  - orcid: https://orcid.org/0000-0001-6296-7282
+    family-names: Tonne
+    given-names: Danah
+    affiliation: Karlsruhe Institute of Technology (KIT)
+  - family-names: Abu-Saleh
+    given-names: Aram
+    affiliation: Freie Universität Berlin (FU)
+  - family-names: Dallendörfer
+    given-names: Anne May
+    affiliation: Freie Universität Berlin (FU)
+  - family-names: Eichhorst
+    given-names: Dana
+    affiliation: Freie Universität Berlin (FU)
+  - family-names: Kozma
+    given-names: Emese
+  - family-names: Martini
+    given-names: Annett
+    affiliation: Freie Universität Berlin (FU)
+  - family-names: Wendl
+    given-names: Katharina Haddasah
+    affiliation: Freie Universität Berlin (FU)
+  - family-names: Mora Zepeda
+    given-names: Juan
+    affiliation: Universität Heidelberg
+contact:
+  - orcid: https://orcid.org/0000-0001-6286-2771
+    family-names: Frank
+    given-names: Laura
+    affiliation: Karlsruhe Institute of Technology (KIT)
+  - orcid: https://orcid.org/0000-0003-3974-3728
+    family-names: Götzelmann
+    given-names: Germaine
+    affiliation: Karlsruhe Institute of Technology (KIT)
+  - orcid: https://orcid.org/0009-0003-2196-9187
+    family-names: Raquet
+    given-names: Christopher
+    affiliation: Karlsruhe Institute of Technology (KIT)
+  - orcid: https://orcid.org/0000-0002-1791-0268
+    family-names: Tögel
+    given-names: Philipp
+    affiliation: Karlsruhe Institute of Technology (KIT)
+  - orcid: https://orcid.org/0000-0001-6296-7282
+    family-names: Tonne
+    given-names: Danah
+    affiliation: Karlsruhe Institute of Technology (KIT)
+license: Apache-2.0
+repository-code: https://github.com/toRoll-Materialized-Holiness/skohub-pages/
